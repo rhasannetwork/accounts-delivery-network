@@ -2,7 +2,7 @@
 
 
 
-#### 1. Project Overview
+### 1. Project Overview
 
 
 
@@ -32,7 +32,7 @@ The network uses the IPv4 address range 192.168.40.024, divided into two 25 subn
 
 
 
-#### 2. Project Objectives
+### 2. Project Objectives
 
 
 
@@ -58,7 +58,7 @@ The objectives of this project are
 
 
 
-#### 3. Network Topology
+### 3. Network Topology
 
 
 
@@ -111,7 +111,7 @@ Note See 'topologynetwork-topology.png' for the complete network diagram.
 
 
 
-#### 4. IP Addressing and Subnetting
+### 4. IP Addressing and Subnetting
 
 
 
@@ -167,7 +167,7 @@ Note Detailed device addressing is available in 'addressingip-addressing-table.m
 
 
 
-#### 5. Network Configuration
+### 5. Network Configuration
 
 
 
@@ -193,7 +193,7 @@ The switches provide local connectivity between the PCs, printers, and router.
 
 
 
-#### 6. Physical Connectivity
+### 6. Physical Connectivity
 
 
 
@@ -217,7 +217,7 @@ Appropriate Ethernet cabling is used for the connections.
 
 
 
-#### 7. Connectivity Testing
+### 7. Connectivity Testing
 
 
 
@@ -247,7 +247,7 @@ Note Testing results and screenshots are documented in the 'testing' and 'screen
 
 
 
-#### 8. Conclusion
+### 8. Conclusion
 
 
 
@@ -263,7 +263,7 @@ The project demonstrates practical understanding of fundamental networking conce
 
 
 
-#### 9. Technologies and Tools
+### 9. Technologies and Tools
 
 
 
